@@ -81,7 +81,7 @@ VALUES
 'Wireless headphones',
 1499,'active');
 
--- PRODUCT CATEFORIES
+-- PRODUCT CATEGORIES
 
 INSERT INTO product_categories
 (product_id, category_id)
